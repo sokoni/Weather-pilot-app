@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "WeatherPilot",
+    "slug": "weather-pilot",
+    "scheme": "weatherpilot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "plugins": ["expo-location"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "foregroundImage": "./assets/adaptive-icon.png", "backgroundColor": "#FFFFFF" } },
+    "extra": {
+      "backendUrl": "http://172.20.10.12:8081"
+    }
+  }
+}
