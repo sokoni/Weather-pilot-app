@@ -1,0 +1,1 @@
+export async function fetchLocalWeather(lat: number, lon: number) { return { name: 'Sample City', main: { temp: 72, feels_like: 70, humidity: 50 }, weather: [{ description: 'Clear sky' }], wind: { speed: 5 } }; }

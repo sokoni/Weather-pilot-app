@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { View, Text, TextInput, Button, ActivityIndicator, Alert, ScrollView } from "react-native";
-import { fetchAviation } from "../api/client";
+import { fetchAviation } from "../api/clients";
 import Card from "../components/Card";
 
 export default function PilotScreen() {
